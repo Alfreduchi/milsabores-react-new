@@ -1,0 +1,18 @@
+.carrito-contenedor {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px solid var(--rosa-suave);
+}
+
+.table-chocolate {
+    background-color: var(--chocolate-medio) !important;
+    color: white !important;
+}
+
+.btn-cantidad {
+    background-color: var(--rosa-suave);
+    border: 1px solid var(--chocolate-medio);
+    width: 30px;
+    height: 30px;
+}

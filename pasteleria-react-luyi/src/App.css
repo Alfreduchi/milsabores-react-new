@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Pacifico&display=swap');
+
+
+body {
+  background-color: #fff5f7 !important;
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+.bg-pasteleria {
+  background-color: #FFC0CB;
+  min-height: 100vh;
+}
+
+:root {
+  --crema-fondo: #FFF5E1;
+  --chocolate-oscuro: #3d1c02;
+  --chocolate-medio: #8B4513;
+  --rosa-suave: #FFC0CB;
+  --blanco-puro: #ffffff;
+}
+
+
+body {
+  background-color: var(--crema-fondo);
+  color: #5D4037;
+  font-family: 'Lato', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+
+h1,
+.display-3 {
+  font-size: 4.5rem !important;
+  line-height: 1.2;
+}
+
+h2.titulo-artistico {
+  font-size: 3rem !important;
+  margin-bottom: 30px;
+}
+
+h4.titulo-brand {
+  font-size: 1.6rem !important;
+  color: #8B4513;
+  line-height: 1.1;
+}
+
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.content-wrapper {
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+
+
+.btn-chocolate {
+  background-color: var(--chocolate-medio) !important;
+  color: var(--crema-fondo) !important;
+  border-radius: 25px;
+  padding: 10px 25px;
+  border: none;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.btn-chocolate:hover {
+  background-color: var(--rosa-suave) !important;
+  color: var(--chocolate-oscuro) !important;
+  transform: scale(1.05);
+}
+
+
+.bg-crema-suave {
+  background-color: #fdf2e9;
+  border-radius: 15px;
+}
+
+.info-relleno,
+.beneficios-header {
+  margin-left: 150px;
+  margin-top: 20px;
+}
+
+
+.border-rosa-fino {
+  border: 1px solid rgba(255, 192, 203, 0.5);
+}
+
+.precio-detalle {
+  font-family: 'Lato', sans-serif;
+  color: var(--chocolate-oscuro);
+}
+
+.bg-rosa-suave {
+  background-color: var(--rosa-suave) !important;
+}
+
+.footer-pasteleria {
+  background-color: #FFC0CB !important;
+  border-top: 3px solid #3d1c02;
+  color: #3d1c02;
+}
+
+.text-chocolate {
+  color: #3d1c02 !important;
+}
+
+.border-chocolate-fino {
+  border-color: rgba(61, 28, 2, 0.2);
+}
+
+.img-carrito-mini {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  border: 2px solid #FFC0CB;
+}
+
+
+.bg-rosa-suave {
+  background-color: #FFC0CB !important;
+  font-weight: bold;
+  text-transform: uppercase;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+}
+
+
+.btn-chocolate-full {
+  background-color: #8B4513 !important;
+  color: white !important;
+  border-radius: 50px !important;
+  font-weight: 800;
+  transition: all 0.3s ease;
+  border: none;
+}
+
+.btn-chocolate-full:hover {
+  background-color: #3d1c02 !important;
+  transform: translateY(-3px);
+  box-shadow: 0 5px 15px rgba(61, 28, 2, 0.3);
+}
+
+
+.table-hover tbody tr:hover {
+  background-color: rgba(255, 192, 203, 0.1);
+}
+
+.btn-outline-chocolate {
+  color: #3d1c02;
+  border-color: #3d1c02;
+  width: 32px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: all 0.2s ease;
+}
+
+.btn-outline-chocolate:hover {
+  background-color: #3d1c02;
+  color: #ffffff;
+}
+
+.fw-bold.px-2 {
+  display: inline-block;
+  text-align: center;
+}
+
+
+html,
+body {
+  overflow-x: hidden;
+  width: 100%;
+}
+
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+@media (max-width: 991.88px) {
+  .navbar-collapse {
+    background-color: #FFC0CB;
+    padding: 1rem;
+    border-radius: 0 0 20px 20px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    border-top: 1px solid rgba(0, 0, 0, 0.05);
+    animation: fadeInDown 0.3s ease-out;
+    
+  }
+
+  
+  .navbar-nav .nav-link {
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(61, 28, 2, 0.1);
+  }
+
+  .navbar-nav .nav-link:last-child {
+    border-bottom: none;
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+.bg-rosa-principal {
+  background-color: #FFC0CB !important;
+}
+
+
+.nav-link {
+  transition: all 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #8B4513 !important;
+  transform: translateY(-2px);
+}
+
+
+body {
+  padding-top: 0;
+}
+
+
+.navbar-toggler {
+  filter: sepia(1) saturate(5) hue-rotate(320deg);
+}

@@ -1,0 +1,18 @@
+.btn-chocolate {
+    background-color: var(--chocolate-medio) !important;
+    color: var(--crema-fondo) !important;
+    border-radius: 25px;
+    padding: 12px 25px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-chocolate:hover {
+    background-color: var(--rosa-suave) !important;
+    color: var(--chocolate-oscuro) !important;
+}
+
+.form-control:focus {
+    border-color: var(--rosa-suave);
+    box-shadow: 0 0 0 0.25rem rgba(255, 192, 203, 0.25);
+}

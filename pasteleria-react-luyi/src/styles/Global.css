@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@400;700&family=Pacifico&display=swap');
+
+:root {
+    --crema-fondo: #FFF5E1;
+    --chocolate-oscuro: #3d1c02;
+    --chocolate-medio: #8B4513;
+    --rosa-suave: #FFC0CB;
+    --blanco-puro: #ffffff;
+}
+
+body {
+    background-color: var(--crema-fondo);
+    color: #5D4037;
+    font-family: 'Lato', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, .titulo-artistico {
+    font-family: 'Pacifico', cursive;
+    color: var(--chocolate-medio);
+}
+
+.btn-chocolate {
+    background-color: var(--chocolate-medio) !important;
+    color: var(--crema-fondo) !important;
+    border-radius: 25px;
+    padding: 12px 25px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-chocolate:hover {
+    background-color: var(--rosa-suave) !important;
+    color: var(--chocolate-oscuro) !important;
+}

@@ -1,0 +1,13 @@
+.border-rosa {
+    border: 5px solid var(--rosa-suave);
+}
+
+.dev-avatar {
+    font-size: 3rem;
+    background-color: var(--crema-fondo);
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    border: 2px solid var(--chocolate-medio);
+}
